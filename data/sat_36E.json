@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "36E",
   "satellite_pos": "36.0E",
-  "updated_at": "2026-11-29T00:00:02.405354",
+  "updated_at": "2026-11-29T04:00:02.068224",
   "count": 254,
   "channels": [
     {
@@ -8490,14 +8490,14 @@
       "country": "Kenya",
       "category": "News",
       "bouquet": "Multichoice Africa",
-      "encryption": "Irdeto 2",
+      "encryption": "FTA",
       "sid": "22007",
       "vpid": "369",
       "audio_tracks": [
         {
           "pid": "370",
           "format": "",
-          "language": "eng"
+          "language": ""
         }
       ],
       "pmt": "368",
