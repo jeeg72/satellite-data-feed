@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "26E",
   "satellite_pos": "26.0E",
-  "updated_at": "2026-11-29T08:00:02.196949",
-  "count": 474,
+  "updated_at": "2026-11-29T12:00:02.896991",
+  "count": 480,
   "channels": [
     {
       "channel_name": "Es'Hail Promo",
@@ -11339,6 +11339,336 @@
       "ms_unreliable": false,
       "ms_suspect": false,
       "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 4",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "4",
+      "vpid": "401",
+      "audio_tracks": [
+        {
+          "pid": "402",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "403",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "404",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "405",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "400",
+      "pcr": "401",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 5",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "5",
+      "vpid": "501",
+      "audio_tracks": [
+        {
+          "pid": "502",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "503",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "504",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "505",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "500",
+      "pcr": "501",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 6",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "6",
+      "vpid": "601",
+      "audio_tracks": [
+        {
+          "pid": "602",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "603",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "604",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "605",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "600",
+      "pcr": "601",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 7",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "7",
+      "vpid": "701",
+      "audio_tracks": [
+        {
+          "pid": "702",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "703",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "704",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "705",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "700",
+      "pcr": "701",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 8",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "8",
+      "vpid": "801",
+      "audio_tracks": [
+        {
+          "pid": "802",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "803",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "804",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "805",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "800",
+      "pcr": "801",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 4K",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "Nagravision 3",
+      "sid": "10",
+      "vpid": "1001",
+      "audio_tracks": [
+        {
+          "pid": "1002",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "1003",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "1004",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "1005",
+          "format": "aac",
+          "language": "eng"
+        }
+      ],
+      "pmt": "1000",
+      "pcr": "1001",
+      "txt": "",
+      "frequency": "12207.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8126",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
