@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "51_5E",
   "satellite_pos": "51.5E",
-  "updated_at": "2026-11-30T08:00:02.593555",
+  "updated_at": "2026-11-30T12:00:01.982911",
   "count": 68,
   "channels": [
     {
@@ -1766,7 +1766,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "В гостях у сказки",
+      "channel_name": "У сказки",
       "country": "",
       "category": "",
       "bouquet": "Belintersat",
