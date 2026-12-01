@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "23_5E",
   "satellite_pos": "23.5E",
-  "updated_at": "2026-12-01T20:00:02.553118",
-  "count": 544,
+  "updated_at": "2026-12-02T00:00:02.479292",
+  "count": 545,
   "channels": [
     {
       "channel_name": "Star Channel Netherlands",
@@ -12741,22 +12741,22 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "1+1 International",
+      "channel_name": "Pryamiy",
       "country": "Ucraina",
       "category": "General",
-      "bouquet": "1plus1 Media",
-      "encryption": "BISS",
+      "bouquet": "",
+      "encryption": "FTA",
       "sid": "7770",
-      "vpid": "1251",
+      "vpid": "7561",
       "audio_tracks": [
         {
-          "pid": "1252",
-          "format": "aac",
-          "language": "aac"
+          "pid": "7562",
+          "format": "",
+          "language": "ukr"
         }
       ],
       "pmt": "7770",
-      "pcr": "1251",
+      "pcr": "7561",
       "txt": "",
       "frequency": "12285.10",
       "polarization": "V",
@@ -12781,22 +12781,22 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "1+1",
+      "channel_name": "We-Ukraine+",
       "country": "Ucraina",
-      "category": "General",
-      "bouquet": "1plus1 Media",
+      "category": "Various",
+      "bouquet": "Streamline Media",
       "encryption": "FTA",
       "sid": "7771",
-      "vpid": "1001",
+      "vpid": "6541",
       "audio_tracks": [
         {
-          "pid": "1002",
-          "format": "aac",
+          "pid": "6542",
+          "format": "",
           "language": "ukr"
         }
       ],
       "pmt": "7771",
-      "pcr": "1001",
+      "pcr": "6541",
       "txt": "",
       "frequency": "12285.10",
       "polarization": "V",
@@ -14357,6 +14357,46 @@
       ],
       "pmt": "2880",
       "pcr": "2881",
+      "txt": "",
+      "frequency": "12304.60",
+      "polarization": "H",
+      "symbol_rate": "30000",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "3",
+      "tid": "3231",
+      "satellite_pos": "23.5E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "NIT_TEST",
+      "country": "",
+      "category": "",
+      "bouquet": "Telekom Srbija",
+      "encryption": "FTA",
+      "sid": "20555",
+      "vpid": "1000",
+      "audio_tracks": [
+        {
+          "pid": "2000",
+          "format": "",
+          "language": "ser"
+        }
+      ],
+      "pmt": "33",
+      "pcr": "1000",
       "txt": "",
       "frequency": "12304.60",
       "polarization": "H",
@@ -18611,9 +18651,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Turizam",
-      "country": "Serbia",
-      "category": "Travel",
+      "channel_name": "ZTV (Bosnia)",
+      "country": "Bosnia Herzegovina",
+      "category": "Various",
       "bouquet": "M:Sat TV",
       "encryption": "Nagravision 3 + Conax",
       "sid": "20129",
@@ -18622,7 +18662,7 @@
         {
           "pid": "1292",
           "format": "",
-          "language": ""
+          "language": "bos"
         }
       ],
       "pmt": "1290",
@@ -18691,18 +18731,18 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "TV Klan",
-      "country": "Albania",
-      "category": "General",
+      "channel_name": "KTV Zrenjanin",
+      "country": "Bosnia Herzegovina",
+      "category": "Regional",
       "bouquet": "M:Sat TV",
-      "encryption": "Nagravision 3",
+      "encryption": "Nagravision 3 + Conax",
       "sid": "20136",
       "vpid": "1361",
       "audio_tracks": [
         {
           "pid": "1362",
           "format": "",
-          "language": "alb"
+          "language": "bos"
         }
       ],
       "pmt": "1360",
