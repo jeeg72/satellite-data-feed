@@ -3,7 +3,7 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-01T00:00:02.184450",
+  "updated_at": "2026-12-01T04:00:02.386917",
   "count": 514,
   "channels": [
     {
@@ -3247,7 +3247,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Sponge Bob",
+      "channel_name": "Nick Toons",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -3607,7 +3607,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Jr Peppa",
+      "channel_name": "Nick Jr Too",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -4972,7 +4972,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Jr Peppa Ireland",
+      "channel_name": "Nick Jr Too Ireland",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -5062,7 +5062,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Sponge Bob Ireland",
+      "channel_name": "Nick Toons Ireland",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -20832,9 +20832,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Modern Greats HD",
+      "channel_name": "Sky Favourites HD",
       "country": "Regno Unito",
-      "category": "Movies",
+      "category": "Intrattenimento",
       "bouquet": "Sky Digital",
       "encryption": "VideoGuard",
       "sid": "3815",
@@ -21237,7 +21237,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Spider-Man HD",
+      "channel_name": "Sky Animation HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
