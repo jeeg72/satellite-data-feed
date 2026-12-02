@@ -3,8 +3,8 @@
   "label": "ncplus — 13.0E",
   "bouquet_id": "ncplus",
   "satellite_pos": "13.0E",
-  "updated_at": "2026-12-02T00:00:02.479292",
-  "count": 270,
+  "updated_at": "2026-12-02T04:00:02.187345",
+  "count": 268,
   "channels": [
     {
       "channel_name": "Canal+ 360",
@@ -1882,86 +1882,6 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nuta Gold",
-      "country": "Polonia",
-      "category": "Intrattenimento",
-      "bouquet": "Orange PolskaPlatforma Canal+",
-      "encryption": "FTA",
-      "sid": "15734",
-      "vpid": "373",
-      "audio_tracks": [
-        {
-          "pid": "432",
-          "format": "",
-          "language": "pol"
-        }
-      ],
-      "pmt": "1034",
-      "pcr": "373",
-      "txt": "",
-      "frequency": "10795.80",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "5/6",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "318",
-      "tid": "11400",
-      "satellite_pos": "13.0E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Nuta TV",
-      "country": "Polonia",
-      "category": "General",
-      "bouquet": "Orange PolskaPlatforma Canal+",
-      "encryption": "FTA",
-      "sid": "15735",
-      "vpid": "374",
-      "audio_tracks": [
-        {
-          "pid": "436",
-          "format": "",
-          "language": "pol"
-        }
-      ],
-      "pmt": "1035",
-      "pcr": "374",
-      "txt": "",
-      "frequency": "10795.80",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "5/6",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "318",
-      "tid": "11400",
-      "satellite_pos": "13.0E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
       "channel_name": "Power TV (Poland)",
       "country": "Polonia",
       "category": "Various",
@@ -2242,9 +2162,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sundance Channel HD",
+      "channel_name": "FilmMania",
       "country": "Polonia",
-      "category": "Intrattenimento",
+      "category": "Movies",
       "bouquet": "Orange PolskaPlatforma Canal+Polsat Box",
       "encryption": "Nagravision 3 + Viaccess 3.0 + Irdeto 2 + Mediaguard 3 + Conax",
       "sid": "15901",
@@ -2257,8 +2177,8 @@
         },
         {
           "pid": "545",
-          "format": "ac3",
-          "language": ""
+          "format": "",
+          "language": "eng"
         }
       ],
       "pmt": "51",
