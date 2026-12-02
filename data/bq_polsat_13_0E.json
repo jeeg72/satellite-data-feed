@@ -3,7 +3,7 @@
   "label": "polsat — 13.0E",
   "bouquet_id": "polsat",
   "satellite_pos": "13.0E",
-  "updated_at": "2026-12-02T00:00:02.479292",
+  "updated_at": "2026-12-02T04:00:02.187345",
   "count": 258,
   "channels": [
     {
@@ -1757,9 +1757,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sundance Channel HD",
+      "channel_name": "FilmMania",
       "country": "Polonia",
-      "category": "Intrattenimento",
+      "category": "Movies",
       "bouquet": "Orange PolskaPlatforma Canal+Polsat Box",
       "encryption": "Nagravision 3 + Viaccess 3.0 + Irdeto 2 + Mediaguard 3 + Conax",
       "sid": "15901",
@@ -1772,8 +1772,8 @@
         },
         {
           "pid": "545",
-          "format": "ac3",
-          "language": ""
+          "format": "",
+          "language": "eng"
         }
       ],
       "pmt": "51",
