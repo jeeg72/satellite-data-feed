@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-02T00:00:02.479292",
-  "count": 854,
+  "updated_at": "2026-12-02T04:00:02.187345",
+  "count": 841,
   "channels": [
     {
       "channel_name": "La 1 UHD",
@@ -20666,566 +20666,6 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "BFM TV HD",
-      "country": "Francia",
-      "category": "News",
-      "bouquet": "Canal+ FranceTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0",
-      "sid": "8301",
-      "vpid": "110",
-      "audio_tracks": [
-        {
-          "pid": "121",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "100",
-      "pcr": "110",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Live 7",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8305",
-      "vpid": "510",
-      "audio_tracks": [
-        {
-          "pid": "521",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "500",
-      "pcr": "510",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Live 8",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8306",
-      "vpid": "610",
-      "audio_tracks": [
-        {
-          "pid": "621",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "600",
-      "pcr": "610",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Live 9",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8307",
-      "vpid": "710",
-      "audio_tracks": [
-        {
-          "pid": "721",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "700",
-      "pcr": "710",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "RMC Story",
-      "country": "Francia",
-      "category": "General",
-      "bouquet": "Canal+ FranceTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0",
-      "sid": "8309",
-      "vpid": "910",
-      "audio_tracks": [
-        {
-          "pid": "921",
-          "format": "ac3",
-          "language": "fra"
-        },
-        {
-          "pid": "922",
-          "format": "ac3",
-          "language": "eng"
-        }
-      ],
-      "pmt": "900",
-      "pcr": "910",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "L´Equipe TV",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ FranceTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0",
-      "sid": "8310",
-      "vpid": "1010",
-      "audio_tracks": [
-        {
-          "pid": "1021",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "1000",
-      "pcr": "1010",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Grand Ecran",
-      "country": "Francia",
-      "category": "Movies",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8314",
-      "vpid": "1410",
-      "audio_tracks": [
-        {
-          "pid": "1421",
-          "format": "ac3",
-          "language": "fra"
-        },
-        {
-          "pid": "1422",
-          "format": "ac3",
-          "language": "eng"
-        }
-      ],
-      "pmt": "1400",
-      "pcr": "1410",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "France 3 Aquitaine",
-      "country": "Francia",
-      "category": "Regional",
-      "bouquet": "Canal+ FranceTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0",
-      "sid": "8315",
-      "vpid": "1510",
-      "audio_tracks": [
-        {
-          "pid": "1521",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "1500",
-      "pcr": "1510",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Live 10",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8316",
-      "vpid": "1610",
-      "audio_tracks": [
-        {
-          "pid": "1621",
-          "format": "ac3",
-          "language": "fra"
-        },
-        {
-          "pid": "1622",
-          "format": "ac3",
-          "language": "eng"
-        }
-      ],
-      "pmt": "1600",
-      "pcr": "1610",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Box Office UHD",
-      "country": "Francia",
-      "category": "Movies",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8317",
-      "vpid": "1710",
-      "audio_tracks": [
-        {
-          "pid": "1721",
-          "format": "eac3",
-          "language": "fra"
-        },
-        {
-          "pid": "1722",
-          "format": "eac3",
-          "language": ""
-        },
-        {
-          "pid": "1723",
-          "format": "eac3",
-          "language": ""
-        }
-      ],
-      "pmt": "1700",
-      "pcr": "1710",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "hevc",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Canal+ Live 6",
-      "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
-      "sid": "8318",
-      "vpid": "1810",
-      "audio_tracks": [
-        {
-          "pid": "1821",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "1800",
-      "pcr": "1810",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Arte HD",
-      "country": "Francia",
-      "category": "Cultural",
-      "bouquet": "Canal+ FranceTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0",
-      "sid": "8321",
-      "vpid": "2110",
-      "audio_tracks": [
-        {
-          "pid": "2121",
-          "format": "ac3",
-          "language": "fra"
-        },
-        {
-          "pid": "2122",
-          "format": "ac3",
-          "language": "eng"
-        },
-        {
-          "pid": "2123",
-          "format": "ac3",
-          "language": ""
-        },
-        {
-          "pid": "2124",
-          "format": "ac3",
-          "language": "ger"
-        }
-      ],
-      "pmt": "2100",
-      "pcr": "2110",
-      "txt": "2141",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Gulli HD",
-      "country": "Francia",
-      "category": "Children",
-      "bouquet": "AustriasatCanal+ FranceTeleSatTNTSAT",
-      "encryption": "Nagravision 3 + Viaccess 3.0 + Mediaguard 3",
-      "sid": "8323",
-      "vpid": "2310",
-      "audio_tracks": [
-        {
-          "pid": "2321",
-          "format": "ac3",
-          "language": "fra"
-        }
-      ],
-      "pmt": "2300",
-      "pcr": "2310",
-      "txt": "",
-      "frequency": "11895.70",
-      "polarization": "V",
-      "symbol_rate": "29700",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1074",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
       "channel_name": "Sky Crime HD Germany",
       "country": "Germania",
       "category": "Series",
@@ -30101,17 +29541,17 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "BeIN Sport Max 7",
+      "channel_name": "France 3 Nouvelle Aquitaine",
       "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
+      "category": "Regional",
+      "bouquet": "Canal+ FranceTNTSAT",
+      "encryption": "Nagravision 3 + Viaccess 3.0",
       "sid": "9605",
       "vpid": "510",
       "audio_tracks": [
         {
           "pid": "521",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
         }
       ],
@@ -30134,25 +29574,35 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "hevc",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
       "t2mi_plp": 0
     },
     {
-      "channel_name": "BeIN Sport Max 8",
+      "channel_name": "France 3 Nice",
       "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
+      "category": "Regional",
+      "bouquet": "Canal+ FranceTNTSAT",
+      "encryption": "Nagravision 3 + Viaccess 3.0",
       "sid": "9606",
       "vpid": "610",
       "audio_tracks": [
         {
           "pid": "621",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
+        },
+        {
+          "pid": "622",
+          "format": "ac3",
+          "language": ""
+        },
+        {
+          "pid": "623",
+          "format": "ac3",
+          "language": ""
         }
       ],
       "pmt": "600",
@@ -30174,25 +29624,35 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "hevc",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
       "t2mi_plp": 0
     },
     {
-      "channel_name": "BeIN Sport Max 9",
+      "channel_name": "France 3 Caen",
       "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
+      "category": "Regional",
+      "bouquet": "Canal+ FranceTNTSAT",
+      "encryption": "Nagravision 3 + Viaccess 3.0",
       "sid": "9607",
       "vpid": "710",
       "audio_tracks": [
         {
           "pid": "721",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
+        },
+        {
+          "pid": "722",
+          "format": "ac3",
+          "language": ""
+        },
+        {
+          "pid": "723",
+          "format": "ac3",
+          "language": ""
         }
       ],
       "pmt": "700",
@@ -30214,25 +29674,35 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "hevc",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
       "t2mi_plp": 0
     },
     {
-      "channel_name": "BeIN Sport Max 10",
+      "channel_name": "TF1 Séries Films",
       "country": "Francia",
-      "category": "Sport",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
+      "category": "Series",
+      "bouquet": "Canal+ FranceTNTSAT",
+      "encryption": "Nagravision 3 + Viaccess 3.0",
       "sid": "9608",
       "vpid": "810",
       "audio_tracks": [
         {
           "pid": "821",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
+        },
+        {
+          "pid": "822",
+          "format": "ac3",
+          "language": ""
+        },
+        {
+          "pid": "823",
+          "format": "ac3",
+          "language": ""
         }
       ],
       "pmt": "800",
@@ -30254,7 +29724,7 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "hevc",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
@@ -30481,18 +29951,28 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Union TV",
+      "channel_name": "Gulli HD",
       "country": "Francia",
-      "category": "Adult",
-      "bouquet": "Canal+ France",
-      "encryption": "Nagravision 3",
+      "category": "Children",
+      "bouquet": "Canal DigitaalCanal+ FranceTNTSAT",
+      "encryption": "Nagravision 3 + Viaccess 3.0",
       "sid": "9614",
       "vpid": "1410",
       "audio_tracks": [
         {
           "pid": "1421",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
+        },
+        {
+          "pid": "1422",
+          "format": "ac3",
+          "language": ""
+        },
+        {
+          "pid": "1423",
+          "format": "ac3",
+          "language": ""
         }
       ],
       "pmt": "1400",
@@ -30514,7 +29994,7 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "hevc",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
@@ -30576,17 +30056,17 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Novelas TV",
+      "channel_name": "Canal+ Live 10",
       "country": "Francia",
-      "category": "Series",
-      "bouquet": "Canal+ France",
+      "category": "Sport",
+      "bouquet": "CSAT",
       "encryption": "Nagravision 3",
       "sid": "9616",
       "vpid": "1610",
       "audio_tracks": [
         {
           "pid": "1621",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
         }
       ],
@@ -32426,17 +31906,17 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Pink X HD",
+      "channel_name": "Canal+ Live 8",
       "country": "Francia",
-      "category": "Adult",
-      "bouquet": "Canal+ France",
+      "category": "Sport",
+      "bouquet": "CSAT",
       "encryption": "Nagravision 3",
       "sid": "10011",
       "vpid": "1110",
       "audio_tracks": [
         {
           "pid": "1121",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
         }
       ],
@@ -32466,17 +31946,17 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Canal Evenement Metropole",
+      "channel_name": "Canal+ Live 9",
       "country": "Francia",
-      "category": "Various",
-      "bouquet": "Canal+ France",
+      "category": "Sport",
+      "bouquet": "CSAT",
       "encryption": "Nagravision 3",
       "sid": "10012",
       "vpid": "1210",
       "audio_tracks": [
         {
           "pid": "1221",
-          "format": "eac3",
+          "format": "ac3",
           "language": "fra"
         }
       ],
