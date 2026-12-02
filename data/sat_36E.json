@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "36E",
   "satellite_pos": "36.0E",
-  "updated_at": "2026-12-02T00:00:02.479292",
-  "count": 269,
+  "updated_at": "2026-12-02T04:00:02.187345",
+  "count": 270,
   "channels": [
     {
       "channel_name": "AL Rasheed TV HD",
@@ -8888,6 +8888,51 @@
       "pmt": "336",
       "pcr": "337",
       "txt": "346",
+      "frequency": "12418.60",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "QPSK",
+      "nid": "878",
+      "tid": "65434",
+      "satellite_pos": "36.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "NSW",
+      "country": "",
+      "category": "",
+      "bouquet": "Multichoice Africa",
+      "encryption": "Irdeto 2",
+      "sid": "3406",
+      "vpid": "353",
+      "audio_tracks": [
+        {
+          "pid": "354",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "355",
+          "format": "",
+          "language": ""
+        }
+      ],
+      "pmt": "352",
+      "pcr": "353",
+      "txt": "",
       "frequency": "12418.60",
       "polarization": "V",
       "symbol_rate": "27500",
