@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "4_8E",
   "satellite_pos": "4.8E",
-  "updated_at": "2026-12-02T12:00:01.935512",
-  "count": 196,
+  "updated_at": "2026-12-02T16:00:02.804015",
+  "count": 199,
   "channels": [
     {
       "channel_name": "WHTV1",
@@ -2141,6 +2141,46 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "Investigation Discovery Europe",
+      "country": "Regno Unito",
+      "category": "Documentaries",
+      "bouquet": "VIASAT",
+      "encryption": "VeriMatrix",
+      "sid": "6187",
+      "vpid": "1871",
+      "audio_tracks": [
+        {
+          "pid": "1872",
+          "format": "aac",
+          "language": "rus"
+        }
+      ],
+      "pmt": "1870",
+      "pcr": "1871",
+      "txt": "",
+      "frequency": "11765.80",
+      "polarization": "H",
+      "symbol_rate": "30000",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "85",
+      "tid": "12",
+      "satellite_pos": "4.8E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "Plus Plus",
       "country": "",
       "category": "",
@@ -3331,6 +3371,61 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "Duo Crime",
+      "country": "Lituania",
+      "category": "Series",
+      "bouquet": "Home 3",
+      "encryption": "VideoGuard",
+      "sid": "10220",
+      "vpid": "4581",
+      "audio_tracks": [
+        {
+          "pid": "4582",
+          "format": "aac",
+          "language": "lit"
+        },
+        {
+          "pid": "4583",
+          "format": "aac",
+          "language": "rus"
+        },
+        {
+          "pid": "4584",
+          "format": "aac",
+          "language": "est"
+        },
+        {
+          "pid": "4585",
+          "format": "aac",
+          "language": "aac"
+        }
+      ],
+      "pmt": "4580",
+      "pcr": "4581",
+      "txt": "",
+      "frequency": "11785.10",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "5/6",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "0",
+      "tid": "201",
+      "satellite_pos": "4.8E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "CurrentTime",
       "country": "Repubblica Ceca",
       "category": "News",
@@ -4057,6 +4152,61 @@
       ],
       "pmt": "5700",
       "pcr": "5701",
+      "txt": "",
+      "frequency": "11938.50",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "5/6",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "85",
+      "tid": "203",
+      "satellite_pos": "4.8E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Duo Comedy",
+      "country": "Lituania",
+      "category": "Comedy",
+      "bouquet": "Home 3",
+      "encryption": "VideoGuard",
+      "sid": "10605",
+      "vpid": "5721",
+      "audio_tracks": [
+        {
+          "pid": "5722",
+          "format": "aac",
+          "language": "est"
+        },
+        {
+          "pid": "5723",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "5724",
+          "format": "aac",
+          "language": "lit"
+        },
+        {
+          "pid": "5725",
+          "format": "aac",
+          "language": "rus"
+        }
+      ],
+      "pmt": "5720",
+      "pcr": "5721",
       "txt": "",
       "frequency": "11938.50",
       "polarization": "V",
