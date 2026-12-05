@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "28_2E",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-05T00:00:02.567482",
+  "updated_at": "2026-12-05T04:00:02.408565",
   "count": 524,
   "channels": [
     {
@@ -21381,7 +21381,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Action HD",
+      "channel_name": "Sky Transformers HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -21390,14 +21390,14 @@
       "vpid": "516",
       "audio_tracks": [
         {
-          "pid": "647",
-          "format": "",
-          "language": "nar"
-        },
-        {
           "pid": "644",
           "format": "ac3",
           "language": "eng"
+        },
+        {
+          "pid": "647",
+          "format": "",
+          "language": "nar"
         }
       ],
       "pmt": "267",
