@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "28_2E",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-08T16:00:02.757393",
-  "count": 524,
+  "updated_at": "2026-12-08T20:00:02.002430",
+  "count": 523,
   "channels": [
     {
       "channel_name": "BBC Parliament HD",
@@ -5826,6 +5826,46 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "Great! Christmas +1",
+      "country": "Regno Unito",
+      "category": "Intrattenimento",
+      "bouquet": "BSkyB",
+      "encryption": "FTA",
+      "sid": "53335",
+      "vpid": "2340",
+      "audio_tracks": [
+        {
+          "pid": "2343",
+          "format": "",
+          "language": "eng"
+        }
+      ],
+      "pmt": "262",
+      "pcr": "2340",
+      "txt": "2346",
+      "frequency": "11306.50",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "2",
+      "tid": "2110",
+      "satellite_pos": "28.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "Great! Mystery +1",
       "country": "Regno Unito",
       "category": "Intrattenimento",
@@ -6725,7 +6765,7 @@
           "language": "eng"
         }
       ],
-      "pmt": "256",
+      "pmt": "258",
       "pcr": "2318",
       "txt": "2356",
       "frequency": "11343.50",
@@ -18366,46 +18406,6 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Together",
-      "country": "Regno Unito",
-      "category": "Talk shows",
-      "bouquet": "Sky Digital",
-      "encryption": "FTA",
-      "sid": "6872",
-      "vpid": "513",
-      "audio_tracks": [
-        {
-          "pid": "641",
-          "format": "",
-          "language": "eng"
-        }
-      ],
-      "pmt": "260",
-      "pcr": "513",
-      "txt": "599",
-      "frequency": "12148.40",
-      "polarization": "H",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2023",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
       "channel_name": "Sky Witness",
       "country": "Regno Unito",
       "category": "Documentaries",
@@ -21358,51 +21358,6 @@
       "pmt": "263",
       "pcr": "523",
       "txt": "587",
-      "frequency": "12284.90",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2030",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Sky Transformers HD",
-      "country": "Regno Unito",
-      "category": "Movies",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "6014",
-      "vpid": "516",
-      "audio_tracks": [
-        {
-          "pid": "644",
-          "format": "ac3",
-          "language": "eng"
-        },
-        {
-          "pid": "647",
-          "format": "",
-          "language": "nar"
-        }
-      ],
-      "pmt": "267",
-      "pcr": "516",
-      "txt": "580",
       "frequency": "12284.90",
       "polarization": "V",
       "symbol_rate": "27500",
