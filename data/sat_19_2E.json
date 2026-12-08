@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-08T20:00:02.002430",
+  "updated_at": "2026-12-09T00:00:02.709445",
   "count": 843,
   "channels": [
     {
@@ -16409,7 +16409,7 @@
       "category": "",
       "bouquet": "Canal DigitaalSky Deutschland",
       "encryption": "Viaccess 5.0 + Irdeto 2 + VideoGuard",
-      "sid": "",
+      "sid": "61320",
       "vpid": "255",
       "audio_tracks": [
         {
@@ -16449,7 +16449,7 @@
       "category": "",
       "bouquet": "Canal DigitaalSky Deutschland",
       "encryption": "Viaccess 5.0 + Irdeto 2 + VideoGuard",
-      "sid": "",
+      "sid": "61321",
       "vpid": "511",
       "audio_tracks": [
         {
