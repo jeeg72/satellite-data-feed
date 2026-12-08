@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-08T16:00:02.757393",
+  "updated_at": "2026-12-08T20:00:02.002430",
   "count": 843,
   "channels": [
     {
@@ -24385,7 +24385,7 @@
       "standard": "DVB-S2",
       "modulation": "16APSK",
       "nid": "1",
-      "tid": "14",
+      "tid": "8",
       "satellite_pos": "19.2E",
       "is_multistream": false,
       "ms_isid": 0,
@@ -24460,7 +24460,7 @@
       "standard": "DVB-S2",
       "modulation": "16APSK",
       "nid": "1",
-      "tid": "14",
+      "tid": "8",
       "satellite_pos": "19.2E",
       "is_multistream": false,
       "ms_isid": 0,
