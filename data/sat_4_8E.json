@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "4_8E",
   "satellite_pos": "4.8E",
-  "updated_at": "2026-12-09T12:00:02.166306",
+  "updated_at": "2026-12-09T16:00:02.232001",
   "count": 199,
   "channels": [
     {
@@ -570,7 +570,7 @@
       "country": "Ucraina",
       "category": "Documentaries",
       "bouquet": "Viasat Ukraine",
-      "encryption": "FTA",
+      "encryption": "VeriMatrix",
       "sid": "6112",
       "vpid": "1121",
       "audio_tracks": [
@@ -610,7 +610,7 @@
       "country": "Ucraina",
       "category": "Various",
       "bouquet": "Viasat Ukraine",
-      "encryption": "FTA",
+      "encryption": "VeriMatrix",
       "sid": "6114",
       "vpid": "1141",
       "audio_tracks": [
@@ -895,7 +895,7 @@
       "country": "Ucraina",
       "category": "News",
       "bouquet": "1plus1 Media",
-      "encryption": "FTA",
+      "encryption": "VeriMatrix",
       "sid": "6135",
       "vpid": "1351",
       "audio_tracks": [
@@ -1455,7 +1455,7 @@
       "country": "Ucraina",
       "category": "Series",
       "bouquet": "1plus1 Media",
-      "encryption": "FTA",
+      "encryption": "VeriMatrix",
       "sid": "6160",
       "vpid": "6161",
       "audio_tracks": [
@@ -2185,7 +2185,7 @@
       "country": "",
       "category": "",
       "bouquet": "1plus1 Media",
-      "encryption": "FTA",
+      "encryption": "VeriMatrix",
       "sid": "6188",
       "vpid": "1121",
       "audio_tracks": [
