@@ -3,8 +3,8 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-09T00:00:02.709445",
-  "count": 511,
+  "updated_at": "2026-12-09T04:00:02.309261",
+  "count": 512,
   "channels": [
     {
       "channel_name": "BBC Parliament HD",
@@ -20954,6 +20954,51 @@
       "pmt": "263",
       "pcr": "523",
       "txt": "587",
+      "frequency": "12284.90",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "2",
+      "tid": "2030",
+      "satellite_pos": "28.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Sky Action HD",
+      "country": "Regno Unito",
+      "category": "Movies",
+      "bouquet": "Sky Digital",
+      "encryption": "VideoGuard",
+      "sid": "6014",
+      "vpid": "516",
+      "audio_tracks": [
+        {
+          "pid": "644",
+          "format": "ac3",
+          "language": "eng"
+        },
+        {
+          "pid": "647",
+          "format": "",
+          "language": "nar"
+        }
+      ],
+      "pmt": "267",
+      "pcr": "516",
+      "txt": "580",
       "frequency": "12284.90",
       "polarization": "V",
       "symbol_rate": "27500",
