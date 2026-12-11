@@ -3,8 +3,8 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-11T08:00:02.698469",
-  "count": 512,
+  "updated_at": "2026-12-11T12:00:02.802844",
+  "count": 508,
   "channels": [
     {
       "channel_name": "BBC Parliament HD",
@@ -15467,7 +15467,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "SkySp F1 HD",
+      "channel_name": "SkySp DartsHD",
       "country": "",
       "category": "",
       "bouquet": "Sky Digital",
@@ -15487,51 +15487,6 @@
         }
       ],
       "pmt": "256",
-      "pcr": "512",
-      "txt": "576",
-      "frequency": "12109.40",
-      "polarization": "H",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2021",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Sky Sports F1 HD",
-      "country": "Regno Unito",
-      "category": "Sport",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "3836",
-      "vpid": "512",
-      "audio_tracks": [
-        {
-          "pid": "640",
-          "format": "",
-          "language": "nar"
-        },
-        {
-          "pid": "660",
-          "format": "ac3",
-          "language": "eng"
-        }
-      ],
-      "pmt": "257",
       "pcr": "512",
       "txt": "576",
       "frequency": "12109.40",
@@ -16857,51 +16812,6 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Sports F1",
-      "country": "Regno Unito",
-      "category": "Sport",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "1307",
-      "vpid": "527",
-      "audio_tracks": [
-        {
-          "pid": "692",
-          "format": "",
-          "language": "eng"
-        },
-        {
-          "pid": "693",
-          "format": "",
-          "language": "nar"
-        }
-      ],
-      "pmt": "274",
-      "pcr": "527",
-      "txt": "602",
-      "frequency": "12148.40",
-      "polarization": "H",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2023",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
       "channel_name": "Sky Sports+",
       "country": "Regno Unito",
       "category": "Sport",
@@ -17827,7 +17737,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "SkySp F1",
+      "channel_name": "SkySp Darts",
       "country": "",
       "category": "",
       "bouquet": "Sky Digital",
@@ -20977,51 +20887,6 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Action HD",
-      "country": "Regno Unito",
-      "category": "Movies",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "6014",
-      "vpid": "516",
-      "audio_tracks": [
-        {
-          "pid": "644",
-          "format": "ac3",
-          "language": "eng"
-        },
-        {
-          "pid": "647",
-          "format": "",
-          "language": "nar"
-        }
-      ],
-      "pmt": "267",
-      "pcr": "516",
-      "txt": "580",
-      "frequency": "12284.90",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2030",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
       "channel_name": "Sky Family HD",
       "country": "Regno Unito",
       "category": "Movies",
@@ -21297,57 +21162,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Sports F1 UHD",
-      "country": "Regno Unito",
-      "category": "Sport",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "9802",
-      "vpid": "522",
-      "audio_tracks": [
-        {
-          "pid": "700",
-          "format": "",
-          "language": "nar"
-        },
-        {
-          "pid": "680",
-          "format": "eac3",
-          "language": "eng"
-        },
-        {
-          "pid": "670",
-          "format": "ac3",
-          "language": "eng"
-        }
-      ],
-      "pmt": "264",
-      "pcr": "522",
-      "txt": "2309",
-      "frequency": "12324.00",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2032",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "hevc",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "SkySpF1 UHD",
+      "channel_name": "SkySpDartsUHD",
       "country": "",
       "category": "",
       "bouquet": "Sky Digital",
@@ -21372,8 +21187,8 @@
         }
       ],
       "pmt": "257",
-      "pcr": "522",
-      "txt": "2309",
+      "pcr": "514",
+      "txt": "577",
       "frequency": "12324.00",
       "polarization": "V",
       "symbol_rate": "27500",
