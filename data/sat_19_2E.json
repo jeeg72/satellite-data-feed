@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-11T12:00:02.802844",
-  "count": 836,
+  "updated_at": "2026-12-11T16:00:01.933544",
+  "count": 844,
   "channels": [
     {
       "channel_name": "La 1 UHD",
@@ -9756,6 +9756,96 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "Movistar Liga Campeones 15",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30850",
+      "vpid": "160",
+      "audio_tracks": [
+        {
+          "pid": "80",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "81",
+          "format": "",
+          "language": "dos"
+        }
+      ],
+      "pmt": "1024",
+      "pcr": "5160",
+      "txt": "",
+      "frequency": "11126.50",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1044",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Liga Campeones 18",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30852",
+      "vpid": "167",
+      "audio_tracks": [
+        {
+          "pid": "118",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "119",
+          "format": "",
+          "language": "dos"
+        }
+      ],
+      "pmt": "1032",
+      "pcr": "5167",
+      "txt": "",
+      "frequency": "11126.50",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1044",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "Movistar Navidad",
       "country": "Spagna",
       "category": "Children",
@@ -9913,6 +10003,96 @@
       "pmt": "1033",
       "pcr": "5164",
       "txt": "45",
+      "frequency": "11126.50",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1044",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Liga Campeones 16",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30860",
+      "vpid": "165",
+      "audio_tracks": [
+        {
+          "pid": "110",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "111",
+          "format": "",
+          "language": "dos"
+        }
+      ],
+      "pmt": "1034",
+      "pcr": "5165",
+      "txt": "",
+      "frequency": "11126.50",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1044",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Liga Campeones 19",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30861",
+      "vpid": "166",
+      "audio_tracks": [
+        {
+          "pid": "114",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "115",
+          "format": "",
+          "language": "cat"
+        }
+      ],
+      "pmt": "1035",
+      "pcr": "5166",
+      "txt": "",
       "frequency": "11126.50",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -10162,6 +10342,51 @@
       ],
       "pmt": "1041",
       "pcr": "5172",
+      "txt": "",
+      "frequency": "11126.50",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1044",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Liga Campeones 17",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30868",
+      "vpid": "173",
+      "audio_tracks": [
+        {
+          "pid": "134",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "135",
+          "format": "",
+          "language": "dos"
+        }
+      ],
+      "pmt": "1042",
+      "pcr": "5173",
       "txt": "",
       "frequency": "11126.50",
       "polarization": "V",
@@ -15644,6 +15869,71 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "Canal+ Liga Campeones HD",
+      "country": "Spagna",
+      "category": "Sport",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30806",
+      "vpid": "160",
+      "audio_tracks": [
+        {
+          "pid": "80",
+          "format": "ac3",
+          "language": "esp"
+        },
+        {
+          "pid": "81",
+          "format": "ac3",
+          "language": "dos"
+        },
+        {
+          "pid": "82",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "83",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "110",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "111",
+          "format": "",
+          "language": ""
+        }
+      ],
+      "pmt": "1024",
+      "pcr": "160",
+      "txt": "",
+      "frequency": "11435.60",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "0",
+      "tid": "1016",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "Movistar Vamos 3 HD",
       "country": "Spagna",
       "category": "Sport",
@@ -15666,6 +15956,101 @@
       "pmt": "1025",
       "pcr": "161",
       "txt": "",
+      "frequency": "11435.60",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "0",
+      "tid": "1016",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Hits HD",
+      "country": "Spagna",
+      "category": "Movies",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3 + Mediaguard",
+      "sid": "30809",
+      "vpid": "162",
+      "audio_tracks": [
+        {
+          "pid": "88",
+          "format": "",
+          "language": "esp"
+        },
+        {
+          "pid": "89",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "90",
+          "format": "",
+          "language": ""
+        }
+      ],
+      "pmt": "1033",
+      "pcr": "162",
+      "txt": "43",
+      "frequency": "11435.60",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "2/3",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "0",
+      "tid": "1016",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Clasicos HD",
+      "country": "Spagna",
+      "category": "Movies",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30814",
+      "vpid": "167",
+      "audio_tracks": [
+        {
+          "pid": "108",
+          "format": "ac3",
+          "language": "esp"
+        },
+        {
+          "pid": "109",
+          "format": "ac3",
+          "language": ""
+        }
+      ],
+      "pmt": "1029",
+      "pcr": "167",
+      "txt": "54",
       "frequency": "11435.60",
       "polarization": "V",
       "symbol_rate": "22000",
