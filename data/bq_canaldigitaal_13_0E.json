@@ -1,0 +1,75 @@
+{
+  "type": "bouquet",
+  "label": "canaldigitaal — 13.0E",
+  "bouquet_id": "canaldigitaal",
+  "satellite_pos": "13.0E",
+  "updated_at": "2026-12-12T16:00:02.725543",
+  "count": 1,
+  "channels": [
+    {
+      "channel_name": "MyZen 4K",
+      "country": "Francia",
+      "category": "Lifestyle",
+      "bouquet": "Canal DigitaalPolsat Box",
+      "encryption": "Nagravision 3 + Viaccess 5.0 + Irdeto 2 + Conax",
+      "sid": "4605",
+      "vpid": "6501",
+      "audio_tracks": [
+        {
+          "pid": "6511",
+          "format": "aac",
+          "language": "esp"
+        },
+        {
+          "pid": "6512",
+          "format": "aac",
+          "language": "eng"
+        },
+        {
+          "pid": "6513",
+          "format": "aac",
+          "language": "fra"
+        },
+        {
+          "pid": "6514",
+          "format": "aac",
+          "language": "rus"
+        },
+        {
+          "pid": "6515",
+          "format": "aac",
+          "language": "tur"
+        },
+        {
+          "pid": "6516",
+          "format": "aac",
+          "language": "pol"
+        }
+      ],
+      "pmt": "6050",
+      "pcr": "6501",
+      "txt": "",
+      "frequency": "10727.00",
+      "polarization": "H",
+      "symbol_rate": "30000",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "318",
+      "tid": "11100",
+      "satellite_pos": "13.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    }
+  ]
+}
