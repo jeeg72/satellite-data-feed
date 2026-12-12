@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "9E",
   "satellite_pos": "9.0E",
-  "updated_at": "2026-12-12T20:00:02.843775",
-  "count": 635,
+  "updated_at": "2026-12-13T00:00:02.771067",
+  "count": 634,
   "channels": [
     {
       "channel_name": "TIN - The Israeli Network",
@@ -11226,51 +11226,6 @@
       ],
       "pmt": "319",
       "pcr": "419",
-      "txt": "",
-      "frequency": "12168.80",
-      "polarization": "H",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "170",
-      "tid": "8",
-      "satellite_pos": "9.0E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Novasports Extra 4 HD",
-      "country": "Grecia",
-      "category": "Sport",
-      "bouquet": "Cosmote",
-      "encryption": "VideoGuard",
-      "sid": "1020",
-      "vpid": "420",
-      "audio_tracks": [
-        {
-          "pid": "520",
-          "format": "",
-          "language": "gre"
-        },
-        {
-          "pid": "620",
-          "format": "",
-          "language": "eng"
-        }
-      ],
-      "pmt": "320",
-      "pcr": "420",
       "txt": "",
       "frequency": "12168.80",
       "polarization": "H",
