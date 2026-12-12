@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "15W",
   "satellite_pos": "15.0W",
-  "updated_at": "2026-12-12T04:00:02.189745",
+  "updated_at": "2026-12-12T08:00:02.237404",
   "count": 76,
   "channels": [
     {
@@ -1301,9 +1301,9 @@
       "frequency": "12597.00",
       "polarization": "V",
       "symbol_rate": "45000",
-      "fec": "3/4",
+      "fec": "4/5",
       "standard": "DVB-S2",
-      "modulation": "8PSK",
+      "modulation": "QPSK",
       "nid": "",
       "tid": "",
       "satellite_pos": "15.0W",
