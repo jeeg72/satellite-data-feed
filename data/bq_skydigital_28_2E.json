@@ -3,7 +3,7 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-13T08:00:02.590501",
+  "updated_at": "2026-12-13T12:00:01.990010",
   "count": 512,
   "channels": [
     {
@@ -21022,7 +21022,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Family HD",
+      "channel_name": "Sky Jumanji HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -21031,14 +21031,14 @@
       "vpid": "517",
       "audio_tracks": [
         {
-          "pid": "654",
-          "format": "",
-          "language": "nar"
-        },
-        {
           "pid": "645",
           "format": "ac3",
           "language": "eng"
+        },
+        {
+          "pid": "654",
+          "format": "",
+          "language": "nar"
         }
       ],
       "pmt": "262",
