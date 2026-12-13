@@ -3,7 +3,7 @@
   "label": "canaldigitaal — 13.0E",
   "bouquet_id": "canaldigitaal",
   "satellite_pos": "13.0E",
-  "updated_at": "2026-12-13T16:00:02.410189",
+  "updated_at": "2026-12-13T20:00:02.348576",
   "count": 1,
   "channels": [
     {
@@ -49,7 +49,7 @@
       "pmt": "6050",
       "pcr": "6501",
       "txt": "",
-      "frequency": "10720.60",
+      "frequency": "10726.90",
       "polarization": "H",
       "symbol_rate": "30000",
       "fec": "3/4",
