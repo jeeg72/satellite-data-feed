@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "28_2E",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-14T16:00:02.929805",
+  "updated_at": "2026-12-14T20:00:02.186696",
   "count": 525,
   "channels": [
     {
@@ -21421,7 +21421,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Fast HD",
+      "channel_name": "Sky Action HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -21466,7 +21466,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Jumanji HD",
+      "channel_name": "Sky Family HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
