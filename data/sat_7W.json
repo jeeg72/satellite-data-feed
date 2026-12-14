@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "7W",
   "satellite_pos": "7.0W",
-  "updated_at": "2026-12-14T20:00:02.186696",
+  "updated_at": "2026-12-15T00:00:04.094411",
   "count": 593,
   "channels": [
     {
@@ -3121,7 +3121,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Test",
+      "channel_name": "MBC MASR COMEDY HD",
       "country": "",
       "category": "",
       "bouquet": "MBC",
