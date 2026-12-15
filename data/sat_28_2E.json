@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "28_2E",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-15T20:00:02.982302",
-  "count": 525,
+  "updated_at": "2026-12-16T00:00:05.943276",
+  "count": 524,
   "channels": [
     {
       "channel_name": "BBC Parliament HD",
@@ -2683,51 +2683,6 @@
       "pmt": "279",
       "pcr": "2292",
       "txt": "2294",
-      "frequency": "11082.30",
-      "polarization": "H",
-      "symbol_rate": "23000",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2065",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Crime & Investigation +1",
-      "country": "Regno Unito",
-      "category": "Documentaries",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "50380",
-      "vpid": "2288",
-      "audio_tracks": [
-        {
-          "pid": "2291",
-          "format": "",
-          "language": "nar"
-        },
-        {
-          "pid": "2289",
-          "format": "",
-          "language": "eng"
-        }
-      ],
-      "pmt": "280",
-      "pcr": "2288",
-      "txt": "2290",
       "frequency": "11082.30",
       "polarization": "H",
       "symbol_rate": "23000",
