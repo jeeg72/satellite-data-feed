@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-15T16:00:02.986833",
-  "count": 845,
+  "updated_at": "2026-12-15T20:00:02.982302",
+  "count": 844,
   "channels": [
     {
       "channel_name": "La 1 UHD",
@@ -8911,9 +8911,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "TEST TP 42",
-      "country": "",
-      "category": "",
+      "channel_name": "Star Channel Spain",
+      "country": "Spagna",
+      "category": "Intrattenimento",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30057",
@@ -8923,11 +8923,16 @@
           "pid": "96",
           "format": "",
           "language": "esp"
+        },
+        {
+          "pid": "97",
+          "format": "",
+          "language": "eng"
         }
       ],
       "pmt": "1031",
       "pcr": "5164",
-      "txt": "",
+      "txt": "59",
       "frequency": "11097.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -9221,9 +9226,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Movistar Vamos 2",
+      "channel_name": "Disney Channel Spain",
       "country": "Spagna",
-      "category": "Sport",
+      "category": "Children",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30073",
@@ -9237,32 +9242,12 @@
         {
           "pid": "4052",
           "format": "",
-          "language": "vo"
-        },
-        {
-          "pid": "4053",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "4054",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "4055",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "4056",
-          "format": "",
-          "language": ""
+          "language": "eng"
         }
       ],
       "pmt": "1047",
       "pcr": "5450",
-      "txt": "",
+      "txt": "47",
       "frequency": "11097.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -9286,9 +9271,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Movistar Liga Campeones",
+      "channel_name": "Movistar+ Originales",
       "country": "Spagna",
-      "category": "Sport",
+      "category": "Movies",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30075",
@@ -9302,32 +9287,12 @@
         {
           "pid": "4092",
           "format": "",
-          "language": "vo"
-        },
-        {
-          "pid": "4193",
-          "format": "",
-          "language": "tre"
-        },
-        {
-          "pid": "4194",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "4195",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "4196",
-          "format": "",
-          "language": ""
+          "language": "dos"
         }
       ],
       "pmt": "1049",
       "pcr": "5490",
-      "txt": "",
+      "txt": "56",
       "frequency": "11097.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -9531,9 +9496,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Movistar Plus+",
+      "channel_name": "AXN Spain",
       "country": "Spagna",
-      "category": "Various",
+      "category": "General",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30088",
@@ -9547,32 +9512,12 @@
         {
           "pid": "131",
           "format": "",
-          "language": "vo"
-        },
-        {
-          "pid": "133",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "134",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "135",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "138",
-          "format": "",
-          "language": ""
+          "language": "dos"
         }
       ],
       "pmt": "1062",
       "pcr": "5173",
-      "txt": "35",
+      "txt": "65",
       "frequency": "11097.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -10411,23 +10356,28 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Canal Sur Andalucia",
+      "channel_name": "Movistar Accion",
       "country": "Spagna",
-      "category": "Regional",
+      "category": "Movies",
       "bouquet": "Movistar+",
-      "encryption": "FTA",
+      "encryption": "Nagravision 3",
       "sid": "30505",
       "vpid": "166",
       "audio_tracks": [
         {
           "pid": "104",
           "format": "",
-          "language": "esp"
+          "language": "esl"
+        },
+        {
+          "pid": "105",
+          "format": "",
+          "language": "dos"
         }
       ],
       "pmt": "1029",
       "pcr": "5166",
-      "txt": "",
+      "txt": "50",
       "frequency": "11156.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -10841,74 +10791,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "#Vamos",
+      "channel_name": "Movistar Drama Public",
       "country": "Spagna",
-      "category": "Sport",
-      "bouquet": "Movistar+",
-      "encryption": "Nagravision 3",
-      "sid": "30515",
-      "vpid": "168",
-      "audio_tracks": [
-        {
-          "pid": "112",
-          "format": "",
-          "language": "esp"
-        },
-        {
-          "pid": "113",
-          "format": "",
-          "language": "vo"
-        },
-        {
-          "pid": "114",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "115",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "118",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "119",
-          "format": "",
-          "language": ""
-        }
-      ],
-      "pmt": "1036",
-      "pcr": "5168",
-      "txt": "",
-      "frequency": "11156.00",
-      "polarization": "V",
-      "symbol_rate": "22000",
-      "fec": "5/6",
-      "standard": "DVB-S",
-      "modulation": "QPSK",
-      "nid": "0",
-      "tid": "1046",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg2",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "M+ VAMOS",
-      "country": "",
-      "category": "",
+      "category": "Series",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30516",
@@ -10917,37 +10802,17 @@
         {
           "pid": "112",
           "format": "",
-          "language": "esp"
+          "language": "esl"
         },
         {
           "pid": "113",
           "format": "",
-          "language": "vo"
-        },
-        {
-          "pid": "114",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "115",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "118",
-          "format": "",
-          "language": ""
-        },
-        {
-          "pid": "119",
-          "format": "",
-          "language": ""
+          "language": "dos"
         }
       ],
       "pmt": "1037",
       "pcr": "5168",
-      "txt": "",
+      "txt": "74",
       "frequency": "11156.00",
       "polarization": "V",
       "symbol_rate": "22000",
@@ -11011,11 +10876,11 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Canal 24 Horas",
+      "channel_name": "La 2",
       "country": "Spagna",
-      "category": "News",
+      "category": "General",
       "bouquet": "Movistar+",
-      "encryption": "FTA",
+      "encryption": "Nagravision 3",
       "sid": "30520",
       "vpid": "173",
       "audio_tracks": [
@@ -11023,6 +10888,11 @@
           "pid": "132",
           "format": "",
           "language": "esp"
+        },
+        {
+          "pid": "133",
+          "format": "",
+          "language": "dos"
         }
       ],
       "pmt": "1044",
@@ -11051,9 +10921,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Movistar Deportes 2",
+      "channel_name": "Movistar Comedia",
       "country": "Spagna",
-      "category": "Sport",
+      "category": "Movies",
       "bouquet": "Movistar+",
       "encryption": "Nagravision 3",
       "sid": "30521",
@@ -11062,17 +10932,17 @@
         {
           "pid": "128",
           "format": "",
-          "language": "esp"
+          "language": "esl"
         },
         {
           "pid": "129",
           "format": "",
-          "language": "vo"
+          "language": "dos"
         }
       ],
       "pmt": "1045",
       "pcr": "5172",
-      "txt": "",
+      "txt": "44",
       "frequency": "11156.00",
       "polarization": "V",
       "symbol_rate": "22000",
