@@ -3,8 +3,8 @@
   "label": "digitalplusa — 19.2E",
   "bouquet_id": "digitalplusa",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-15T20:00:02.982302",
-  "count": 181,
+  "updated_at": "2026-12-16T00:00:05.943276",
+  "count": 182,
   "channels": [
     {
       "channel_name": "Movistar Plus+ HD",
@@ -6474,6 +6474,51 @@
       "pmt": "1038",
       "pcr": "5164",
       "txt": "",
+      "frequency": "11156.00",
+      "polarization": "V",
+      "symbol_rate": "22000",
+      "fec": "5/6",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1046",
+      "satellite_pos": "19.2E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Movistar Drama",
+      "country": "Spagna",
+      "category": "Series",
+      "bouquet": "Movistar+",
+      "encryption": "Nagravision 3",
+      "sid": "30515",
+      "vpid": "168",
+      "audio_tracks": [
+        {
+          "pid": "112",
+          "format": "",
+          "language": "esl"
+        },
+        {
+          "pid": "113",
+          "format": "",
+          "language": "dos"
+        }
+      ],
+      "pmt": "1036",
+      "pcr": "5168",
+      "txt": "74",
       "frequency": "11156.00",
       "polarization": "V",
       "symbol_rate": "22000",
