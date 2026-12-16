@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "8W",
   "satellite_pos": "8.0W",
-  "updated_at": "2026-12-16T08:00:02.933214",
-  "count": 234,
+  "updated_at": "2026-12-16T12:00:03.849705",
+  "count": 235,
   "channels": [
     {
       "channel_name": "Asil TV",
@@ -1490,6 +1490,51 @@
       "ms_unreliable": false,
       "ms_suspect": false,
       "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "beIN Alwasm",
+      "country": "Qatar",
+      "category": "Various",
+      "bouquet": "",
+      "encryption": "FTA",
+      "sid": "413",
+      "vpid": "526",
+      "audio_tracks": [
+        {
+          "pid": "790",
+          "format": "",
+          "language": "ara"
+        },
+        {
+          "pid": "791",
+          "format": "",
+          "language": "eng"
+        }
+      ],
+      "pmt": "268",
+      "pcr": "526",
+      "txt": "",
+      "frequency": "10971.30",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S",
+      "modulation": "QPSK",
+      "nid": "1918",
+      "tid": "20200",
+      "satellite_pos": "8.0W",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
@@ -3359,9 +3404,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Asrar Ahlayat",
+      "channel_name": "Classic Drama",
       "country": "non definito",
-      "category": "Various",
+      "category": "Series",
       "bouquet": "ViewMedia",
       "encryption": "FTA",
       "sid": "40",
@@ -3392,7 +3437,7 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "mpeg2",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
