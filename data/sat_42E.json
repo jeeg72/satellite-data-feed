@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "42E",
   "satellite_pos": "42.0E",
-  "updated_at": "2026-12-16T08:00:02.933214",
+  "updated_at": "2026-12-16T12:00:03.849705",
   "count": 424,
   "channels": [
     {
@@ -6823,7 +6823,7 @@
       "pmt": "",
       "pcr": "4300",
       "txt": "",
-      "frequency": "11901.00",
+      "frequency": "11901.30",
       "polarization": "V",
       "symbol_rate": "12500",
       "fec": "2/3",
@@ -6868,7 +6868,7 @@
       "pmt": "",
       "pcr": "4301",
       "txt": "",
-      "frequency": "11901.00",
+      "frequency": "11901.30",
       "polarization": "V",
       "symbol_rate": "12500",
       "fec": "2/3",
