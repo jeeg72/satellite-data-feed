@@ -2,49 +2,9 @@
   "type": "satellite",
   "label": "3E",
   "satellite_pos": "3.0E",
-  "updated_at": "2026-12-16T20:00:02.472806",
-  "count": 23,
+  "updated_at": "2026-12-17T04:00:02.084874",
+  "count": 22,
   "channels": [
-    {
-      "channel_name": "SUDFM_TV",
-      "country": "",
-      "category": "",
-      "bouquet": "RASCOM",
-      "encryption": "FTA",
-      "sid": "20",
-      "vpid": "80",
-      "audio_tracks": [
-        {
-          "pid": "81",
-          "format": "aac",
-          "language": "aac"
-        }
-      ],
-      "pmt": "79",
-      "pcr": "80",
-      "txt": "",
-      "frequency": "11430.20",
-      "polarization": "H",
-      "symbol_rate": "18330",
-      "fec": "3/4",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1",
-      "satellite_pos": "3.0E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
     {
       "channel_name": "Canal 2 International",
       "country": "",
@@ -485,9 +445,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "ROHOBOTH_tv",
-      "country": "",
-      "category": "",
+      "channel_name": "NTA Cameroun",
+      "country": "Cameroun",
+      "category": "General",
       "bouquet": "RASCOM",
       "encryption": "FTA",
       "sid": "66",
@@ -496,7 +456,7 @@
         {
           "pid": "68",
           "format": "aac",
-          "language": "aac"
+          "language": "fra"
         }
       ],
       "pmt": "66",
