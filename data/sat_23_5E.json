@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "23_5E",
   "satellite_pos": "23.5E",
-  "updated_at": "2026-12-17T16:00:04.045827",
-  "count": 549,
+  "updated_at": "2026-12-17T20:00:04.210840",
+  "count": 550,
   "channels": [
     {
       "channel_name": "Star Channel Netherlands",
@@ -3767,6 +3767,56 @@
       ],
       "pmt": "8100",
       "pcr": "8110",
+      "txt": "",
+      "frequency": "11934.10",
+      "polarization": "V",
+      "symbol_rate": "29900",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "3",
+      "tid": "3212",
+      "satellite_pos": "23.5E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Viasat Epic Drama HD.",
+      "country": "",
+      "category": "",
+      "bouquet": "M:Sat TV",
+      "encryption": "Nagravision 3 + Conax",
+      "sid": "",
+      "vpid": "8010",
+      "audio_tracks": [
+        {
+          "pid": "8020",
+          "format": "",
+          "language": "cze"
+        },
+        {
+          "pid": "8021",
+          "format": "",
+          "language": ""
+        },
+        {
+          "pid": "8022",
+          "format": "",
+          "language": "hun"
+        }
+      ],
+      "pmt": "8001",
+      "pcr": "8010",
       "txt": "",
       "frequency": "11934.10",
       "polarization": "V",
