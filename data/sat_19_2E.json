@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-18T08:00:02.177889",
+  "updated_at": "2026-12-18T12:00:02.189454",
   "count": 813,
   "channels": [
     {
@@ -15733,7 +15733,7 @@
       "country": "Spagna",
       "category": "Sport",
       "bouquet": "Movistar+",
-      "encryption": "Nagravision 3 + Mediaguard",
+      "encryption": "Nagravision 3",
       "sid": "30805",
       "vpid": "165",
       "audio_tracks": [
@@ -15788,19 +15788,19 @@
       "country": "Spagna",
       "category": "Sport",
       "bouquet": "Movistar+",
-      "encryption": "Nagravision 3",
+      "encryption": "Nagravision 3 + Mediaguard",
       "sid": "30806",
       "vpid": "160",
       "audio_tracks": [
         {
           "pid": "80",
-          "format": "ac3",
-          "language": "esp"
+          "format": "",
+          "language": ""
         },
         {
           "pid": "81",
-          "format": "ac3",
-          "language": "dos"
+          "format": "",
+          "language": ""
         },
         {
           "pid": "82",
@@ -15815,12 +15815,12 @@
         {
           "pid": "110",
           "format": "",
-          "language": ""
+          "language": "eus"
         },
         {
           "pid": "111",
           "format": "",
-          "language": ""
+          "language": "glg"
         }
       ],
       "pmt": "1024",
@@ -15842,7 +15842,7 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "mpeg4",
+      "video_format": "mpeg2",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
@@ -15853,7 +15853,7 @@
       "country": "Spagna",
       "category": "Sport",
       "bouquet": "Movistar+",
-      "encryption": "Nagravision 3 + Mediaguard",
+      "encryption": "Nagravision 3",
       "sid": "30807",
       "vpid": "161",
       "audio_tracks": [
@@ -15898,24 +15898,24 @@
       "country": "Spagna",
       "category": "Movies",
       "bouquet": "Movistar+",
-      "encryption": "Nagravision 3 + Mediaguard",
+      "encryption": "Nagravision 3",
       "sid": "30809",
       "vpid": "162",
       "audio_tracks": [
         {
           "pid": "88",
-          "format": "",
+          "format": "ac3",
           "language": "esp"
         },
         {
           "pid": "89",
-          "format": "",
+          "format": "ac3",
           "language": ""
         },
         {
           "pid": "90",
           "format": "",
-          "language": ""
+          "language": "ads"
         }
       ],
       "pmt": "1033",
@@ -15937,7 +15937,7 @@
       "pls_mode": "",
       "ms_unreliable": false,
       "ms_suspect": false,
-      "video_format": "mpeg2",
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
