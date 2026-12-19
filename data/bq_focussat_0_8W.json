@@ -3,8 +3,8 @@
   "label": "focussat — 0.8W",
   "bouquet_id": "focussat",
   "satellite_pos": "0.8W",
-  "updated_at": "2026-12-19T08:00:02.662355",
-  "count": 358,
+  "updated_at": "2026-12-19T12:00:02.509941",
+  "count": 359,
   "channels": [
     {
       "channel_name": "Galaxy 4",
@@ -10846,6 +10846,51 @@
       "ms_unreliable": false,
       "ms_suspect": false,
       "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Film+ CZE",
+      "country": "",
+      "category": "",
+      "bouquet": "Focus Sat",
+      "encryption": "Nagravision 3 + Irdeto 2 + Conax + Cryptoworks",
+      "sid": "31408",
+      "vpid": "1501",
+      "audio_tracks": [
+        {
+          "pid": "1511",
+          "format": "",
+          "language": "cze"
+        },
+        {
+          "pid": "1512",
+          "format": "",
+          "language": "cze"
+        }
+      ],
+      "pmt": "1700",
+      "pcr": "1501",
+      "txt": "",
+      "frequency": "12149.80",
+      "polarization": "V",
+      "symbol_rate": "30000",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "1536",
+      "tid": "716",
+      "satellite_pos": "0.8W",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg2",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
