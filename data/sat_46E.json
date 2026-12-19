@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "46E",
   "satellite_pos": "46.0E",
-  "updated_at": "2026-12-19T16:00:02.062826",
+  "updated_at": "2026-12-19T20:00:02.952723",
   "count": 108,
   "channels": [
     {
@@ -2572,8 +2572,8 @@
     },
     {
       "channel_name": "Azam Sports 1 HD",
-      "country": "",
-      "category": "",
+      "country": "Tanzania",
+      "category": "Sport",
       "bouquet": "Azam Digital",
       "encryption": "Nagravision 3",
       "sid": "111",
@@ -2617,8 +2617,8 @@
     },
     {
       "channel_name": "Azam Sports 2 HD",
-      "country": "",
-      "category": "",
+      "country": "Tanzania",
+      "category": "Sport",
       "bouquet": "Azam Digital",
       "encryption": "Nagravision 3",
       "sid": "112",
@@ -2662,8 +2662,8 @@
     },
     {
       "channel_name": "Azam Sports 3 HD",
-      "country": "",
-      "category": "",
+      "country": "Tanzania",
+      "category": "Sport",
       "bouquet": "Azam Digital",
       "encryption": "Nagravision 3",
       "sid": "113",
@@ -2707,8 +2707,8 @@
     },
     {
       "channel_name": "Azam Sports 4 HD",
-      "country": "",
-      "category": "",
+      "country": "Tanzania",
+      "category": "Sport",
       "bouquet": "Azam Digital",
       "encryption": "Nagravision 3",
       "sid": "114",
