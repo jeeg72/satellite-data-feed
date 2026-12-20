@@ -3,7 +3,7 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-20T16:00:02.220600",
+  "updated_at": "2026-12-20T20:00:02.786907",
   "count": 508,
   "channels": [
     {
@@ -20617,9 +20617,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Drama HD",
+      "channel_name": "Sky Hallmark+ HD",
       "country": "Regno Unito",
-      "category": "Movies",
+      "category": "Intrattenimento",
       "bouquet": "Sky Digital",
       "encryption": "VideoGuard",
       "sid": "3816",
@@ -20662,7 +20662,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Scifi/Horror HD",
+      "channel_name": "Sky Mockingjay HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -20842,7 +20842,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Family HD",
+      "channel_name": "Sky Spider-Man HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
