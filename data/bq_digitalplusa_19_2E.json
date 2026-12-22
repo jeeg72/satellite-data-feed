@@ -3,7 +3,7 @@
   "label": "digitalplusa — 19.2E",
   "bouquet_id": "digitalplusa",
   "satellite_pos": "19.2E",
-  "updated_at": "2026-12-22T20:00:01.963755",
+  "updated_at": "2026-12-23T00:00:03.097045",
   "count": 182,
   "channels": [
     {
@@ -3063,7 +3063,7 @@
       ],
       "pmt": "1031",
       "pcr": "5168",
-      "txt": "",
+      "txt": "32",
       "frequency": "10935.50",
       "polarization": "V",
       "symbol_rate": "22000",
