@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "46E",
   "satellite_pos": "46.0E",
-  "updated_at": "2026-12-22T20:00:01.963755",
+  "updated_at": "2026-12-23T00:00:03.097045",
   "count": 108,
   "channels": [
     {
@@ -709,7 +709,7 @@
       "fec": "2/3",
       "standard": "DVB-S2",
       "modulation": "QPSK",
-      "nid": "0",
+      "nid": "1",
       "tid": "1",
       "satellite_pos": "46.0E",
       "is_multistream": false,
