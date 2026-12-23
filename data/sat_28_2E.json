@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "28_2E",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-23T08:00:02.782987",
+  "updated_at": "2026-12-23T12:00:02.120525",
   "count": 521,
   "channels": [
     {
@@ -21106,7 +21106,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Mockingjay HD",
+      "channel_name": "Sky Scifi/Horror HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -21286,7 +21286,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Spider-Man HD",
+      "channel_name": "Sky Family HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -21466,7 +21466,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Bourne HD",
+      "channel_name": "Sky Thriller HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
