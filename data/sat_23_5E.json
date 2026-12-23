@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "23_5E",
   "satellite_pos": "23.5E",
-  "updated_at": "2026-12-23T00:00:03.097045",
+  "updated_at": "2026-12-23T04:00:02.250734",
   "count": 550,
   "channels": [
     {
@@ -906,7 +906,7 @@
       "category": "",
       "bouquet": "M:Sat TV",
       "encryption": "Nagravision 3 + Conax",
-      "sid": "",
+      "sid": "6124",
       "vpid": "579",
       "audio_tracks": [
         {
@@ -4376,7 +4376,7 @@
       "category": "",
       "bouquet": "M:Sat TV",
       "encryption": "Nagravision 3 + Conax",
-      "sid": "",
+      "sid": "14127",
       "vpid": "2610",
       "audio_tracks": [
         {
@@ -4981,7 +4981,7 @@
       "category": "",
       "bouquet": "M:Sat TV",
       "encryption": "Nagravision 3 + Conax",
-      "sid": "",
+      "sid": "15409",
       "vpid": "1701",
       "audio_tracks": [
         {
