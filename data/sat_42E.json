@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "42E",
   "satellite_pos": "42.0E",
-  "updated_at": "2026-12-24T08:00:01.935670",
-  "count": 424,
+  "updated_at": "2026-12-24T12:00:04.867898",
+  "count": 426,
   "channels": [
     {
       "channel_name": "TV Net HD",
@@ -4332,7 +4332,7 @@
       "bouquet": "Service Provider",
       "encryption": "BISS",
       "sid": "1",
-      "vpid": "3000",
+      "vpid": "512",
       "audio_tracks": [
         {
           "pid": "4112",
@@ -4340,7 +4340,7 @@
           "language": "eng"
         },
         {
-          "pid": "3001",
+          "pid": "4128",
           "format": "",
           "language": "eng"
         }
@@ -4348,7 +4348,7 @@
       "pmt": "2048",
       "pcr": "8190",
       "txt": "",
-      "frequency": "11515.70",
+      "frequency": "11565.00",
       "polarization": "V",
       "symbol_rate": "8000",
       "fec": "5/6",
@@ -4371,13 +4371,13 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "SPOR PGM",
-      "country": "",
-      "category": "",
+      "channel_name": "TRT Spor HD",
+      "country": "Turchia",
+      "category": "Sport",
       "bouquet": "TRT",
       "encryption": "BISS",
       "sid": "25",
-      "vpid": "512",
+      "vpid": "516",
       "audio_tracks": [
         {
           "pid": "542",
@@ -4385,24 +4385,14 @@
           "language": "eng"
         },
         {
-          "pid": "4128",
+          "pid": "543",
           "format": "",
           "language": "eng"
         },
         {
-          "pid": "4144",
+          "pid": "544",
           "format": "",
-          "language": "eng"
-        },
-        {
-          "pid": "4160",
-          "format": "",
-          "language": "eng"
-        },
-        {
-          "pid": "4176",
-          "format": "",
-          "language": "tur"
+          "language": ""
         },
         {
           "pid": "4192",
@@ -4413,7 +4403,7 @@
       "pmt": "3181",
       "pcr": "8181",
       "txt": "",
-      "frequency": "11515.70",
+      "frequency": "11565.00",
       "polarization": "V",
       "symbol_rate": "8000",
       "fec": "5/6",
@@ -4436,13 +4426,13 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "HABER PGM",
-      "country": "",
-      "category": "",
+      "channel_name": "TRT Haber HD",
+      "country": "Turchia",
+      "category": "News",
       "bouquet": "TRT",
       "encryption": "BISS",
       "sid": "26",
-      "vpid": "514",
+      "vpid": "530",
       "audio_tracks": [
         {
           "pid": "1705",
@@ -4455,12 +4445,7 @@
           "language": "eng"
         },
         {
-          "pid": "4145",
-          "format": "",
-          "language": "tur"
-        },
-        {
-          "pid": "4161",
+          "pid": "1905",
           "format": "",
           "language": "tur"
         }
@@ -4468,7 +4453,7 @@
       "pmt": "37",
       "pcr": "1605",
       "txt": "",
-      "frequency": "11515.70",
+      "frequency": "11565.00",
       "polarization": "V",
       "symbol_rate": "8000",
       "fec": "5/6",
@@ -4502,18 +4487,18 @@
         {
           "pid": "256",
           "format": "",
-          "language": "eng"
+          "language": "tur"
         },
         {
           "pid": "257",
           "format": "",
-          "language": "eng"
+          "language": ""
         }
       ],
       "pmt": "32",
       "pcr": "101",
       "txt": "",
-      "frequency": "11515.70",
+      "frequency": "11565.00",
       "polarization": "V",
       "symbol_rate": "8000",
       "fec": "5/6",
@@ -17440,6 +17425,91 @@
       "modulation": "8PSK",
       "nid": "1070",
       "tid": "42104",
+      "satellite_pos": "42.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "ANKARA BURO 1",
+      "country": "",
+      "category": "",
+      "bouquet": "ANKARA BURO 1",
+      "encryption": "BISS",
+      "sid": "1",
+      "vpid": "33",
+      "audio_tracks": [
+        {
+          "pid": "34",
+          "format": "",
+          "language": "tur"
+        },
+        {
+          "pid": "35",
+          "format": "",
+          "language": "tur"
+        }
+      ],
+      "pmt": "32",
+      "pcr": "33",
+      "txt": "",
+      "frequency": "12574.60",
+      "polarization": "H",
+      "symbol_rate": "2480",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "65535",
+      "tid": "1",
+      "satellite_pos": "42.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "ANKARA BURO 2",
+      "country": "",
+      "category": "",
+      "bouquet": "ANKARA BURO 2",
+      "encryption": "BISS",
+      "sid": "2",
+      "vpid": "37",
+      "audio_tracks": [
+        {
+          "pid": "38",
+          "format": "",
+          "language": "tur"
+        }
+      ],
+      "pmt": "36",
+      "pcr": "37",
+      "txt": "",
+      "frequency": "12574.60",
+      "polarization": "H",
+      "symbol_rate": "2480",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "65535",
+      "tid": "1",
       "satellite_pos": "42.0E",
       "is_multistream": false,
       "ms_isid": 0,
