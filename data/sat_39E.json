@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "39E",
   "satellite_pos": "39.0E",
-  "updated_at": "2026-12-24T08:00:01.935670",
+  "updated_at": "2026-12-24T12:00:04.867898",
   "count": 558,
   "channels": [
     {
@@ -3309,8 +3309,8 @@
       "channel_name": "Big Brother VIP Albania 1",
       "country": "Albania",
       "category": "Real TV",
-      "bouquet": "Tring Digital",
-      "encryption": "FTA",
+      "bouquet": "Tring TV",
+      "encryption": "Conax",
       "sid": "6800",
       "vpid": "6801",
       "audio_tracks": [
@@ -3349,8 +3349,8 @@
       "channel_name": "Big Brother VIP Albania 2",
       "country": "Albania",
       "category": "Real TV",
-      "bouquet": "Tring Digital",
-      "encryption": "FTA",
+      "bouquet": "Tring TV",
+      "encryption": "Conax",
       "sid": "6900",
       "vpid": "6901",
       "audio_tracks": [
