@@ -3,7 +3,7 @@
   "label": "orfdigital — 9.0E",
   "bouquet_id": "orfdigital",
   "satellite_pos": "9.0E",
-  "updated_at": "2026-12-24T00:00:03.077906",
+  "updated_at": "2026-12-24T04:00:01.999896",
   "count": 2,
   "channels": [
     {
@@ -29,7 +29,7 @@
       "pmt": "312",
       "pcr": "2000",
       "txt": "2009",
-      "frequency": "12466.10",
+      "frequency": "12465.80",
       "polarization": "V",
       "symbol_rate": "41950",
       "fec": "2/3",
@@ -74,7 +74,7 @@
       "pmt": "313",
       "pcr": "2010",
       "txt": "2019",
-      "frequency": "12466.10",
+      "frequency": "12465.80",
       "polarization": "V",
       "symbol_rate": "41950",
       "fec": "2/3",
