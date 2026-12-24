@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "26E",
   "satellite_pos": "26.0E",
-  "updated_at": "2026-12-24T08:00:01.935670",
-  "count": 488,
+  "updated_at": "2026-12-24T12:00:04.867898",
+  "count": 489,
   "channels": [
     {
       "channel_name": "Es'Hail Promo",
@@ -9230,18 +9230,33 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "test.1",
-      "country": "",
-      "category": "",
+      "channel_name": "Thmanyah 1",
+      "country": "non definito",
+      "category": "Sport",
       "bouquet": "thmanyah",
       "encryption": "Nagravision 3",
-      "sid": "1",
+      "sid": "",
       "vpid": "101",
       "audio_tracks": [
         {
           "pid": "102",
           "format": "aac",
           "language": "ara"
+        },
+        {
+          "pid": "103",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "104",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "105",
+          "format": "aac",
+          "language": "eng"
         }
       ],
       "pmt": "100",
@@ -9270,9 +9285,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "test.2",
-      "country": "",
-      "category": "",
+      "channel_name": "Thmanyah 2",
+      "country": "non definito",
+      "category": "Sport",
       "bouquet": "thmanyah",
       "encryption": "Nagravision 3",
       "sid": "2",
@@ -9282,6 +9297,21 @@
           "pid": "202",
           "format": "aac",
           "language": "ara"
+        },
+        {
+          "pid": "203",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "204",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "205",
+          "format": "aac",
+          "language": "eng"
         }
       ],
       "pmt": "200",
@@ -9310,22 +9340,77 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Thmanyah 1",
+      "channel_name": "Thmanyah 3",
       "country": "non definito",
       "category": "Sport",
-      "bouquet": "Asharq Bloomberg",
+      "bouquet": "thmanyah",
       "encryption": "FTA",
       "sid": "3",
       "vpid": "301",
       "audio_tracks": [
         {
           "pid": "302",
-          "format": "",
+          "format": "aac",
           "language": "ara"
+        },
+        {
+          "pid": "303",
+          "format": "aac",
+          "language": "aac"
+        },
+        {
+          "pid": "304",
+          "format": "aac",
+          "language": "ara"
+        },
+        {
+          "pid": "305",
+          "format": "aac",
+          "language": "eng"
         }
       ],
       "pmt": "300",
       "pcr": "301",
+      "txt": "",
+      "frequency": "12016.20",
+      "polarization": "V",
+      "symbol_rate": "27500",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "702",
+      "tid": "8116",
+      "satellite_pos": "26.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "hevc",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "Thmanyah 1",
+      "country": "non definito",
+      "category": "Sport",
+      "bouquet": "thmanyah",
+      "encryption": "FTA",
+      "sid": "11",
+      "vpid": "1101",
+      "audio_tracks": [
+        {
+          "pid": "1102",
+          "format": "",
+          "language": "ara"
+        }
+      ],
+      "pmt": "1100",
+      "pcr": "1101",
       "txt": "",
       "frequency": "12016.20",
       "polarization": "V",
