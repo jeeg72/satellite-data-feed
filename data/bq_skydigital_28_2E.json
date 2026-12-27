@@ -3,7 +3,7 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-27T16:00:02.641793",
+  "updated_at": "2026-12-27T20:00:02.345794",
   "count": 506,
   "channels": [
     {
@@ -20717,8 +20717,8 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Indiana Jones HD",
-      "country": "Italia",
+      "channel_name": "Sky Action HD",
+      "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
       "encryption": "VideoGuard",
@@ -20762,7 +20762,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Shaun HD",
+      "channel_name": "Sky Family HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -20942,7 +20942,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky M:I HD",
+      "channel_name": "Sky Thriller HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
