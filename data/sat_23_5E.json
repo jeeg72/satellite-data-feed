@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "23_5E",
   "satellite_pos": "23.5E",
-  "updated_at": "2026-12-28T08:00:02.207340",
-  "count": 550,
+  "updated_at": "2026-12-28T12:00:02.023099",
+  "count": 549,
   "channels": [
     {
       "channel_name": "Star Channel Netherlands",
@@ -10506,46 +10506,6 @@
         }
       ],
       "pmt": "2797",
-      "pcr": "597",
-      "txt": "",
-      "frequency": "12187.60",
-      "polarization": "H",
-      "symbol_rate": "29900",
-      "fec": "3/4",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "3",
-      "tid": "3225",
-      "satellite_pos": "23.5E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "4! Story TV",
-      "country": "Ungheria",
-      "category": "General",
-      "bouquet": "M7 Group",
-      "encryption": "Nagravision 3 + Conax",
-      "sid": "21170",
-      "vpid": "597",
-      "audio_tracks": [
-        {
-          "pid": "197",
-          "format": "",
-          "language": "hun"
-        }
-      ],
-      "pmt": "2800",
       "pcr": "597",
       "txt": "",
       "frequency": "12187.60",
