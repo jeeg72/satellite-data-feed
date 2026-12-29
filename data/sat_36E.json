@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "36E",
   "satellite_pos": "36.0E",
-  "updated_at": "2026-12-29T20:00:01.932052",
-  "count": 271,
+  "updated_at": "2026-12-30T00:00:03.175900",
+  "count": 273,
   "channels": [
     {
       "channel_name": "AL Rasheed TV HD",
@@ -1446,6 +1446,71 @@
       "t2mi_plp": 0
     },
     {
+      "channel_name": "IHA ANA YAYIN",
+      "country": "",
+      "category": "",
+      "bouquet": "",
+      "encryption": "FTA",
+      "sid": "1",
+      "vpid": "100",
+      "audio_tracks": [
+        {
+          "pid": "101",
+          "format": "",
+          "language": "tur"
+        },
+        {
+          "pid": "1120",
+          "format": "",
+          "language": "ara"
+        },
+        {
+          "pid": "1340",
+          "format": "",
+          "language": "bul"
+        },
+        {
+          "pid": "1560",
+          "format": "",
+          "language": "cze"
+        },
+        {
+          "pid": "1780",
+          "format": "",
+          "language": "ned"
+        },
+        {
+          "pid": "1910",
+          "format": "",
+          "language": "eng"
+        }
+      ],
+      "pmt": "2048",
+      "pcr": "8190",
+      "txt": "",
+      "frequency": "11555.60",
+      "polarization": "V",
+      "symbol_rate": "3333",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "8PSK",
+      "nid": "0",
+      "tid": "0",
+      "satellite_pos": "36.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
       "channel_name": "Al Anbar",
       "country": "non definito",
       "category": "Various",
@@ -1485,6 +1550,46 @@
       "ms_unreliable": false,
       "ms_suspect": false,
       "video_format": "mpeg2",
+      "fixed_from_satellite": false,
+      "t2mi": false,
+      "t2mi_pid": 0,
+      "t2mi_plp": 0
+    },
+    {
+      "channel_name": "SNG-5",
+      "country": "",
+      "category": "",
+      "bouquet": "TV-Provider",
+      "encryption": "FTA",
+      "sid": "257",
+      "vpid": "257",
+      "audio_tracks": [
+        {
+          "pid": "258",
+          "format": "",
+          "language": ""
+        }
+      ],
+      "pmt": "256",
+      "pcr": "259",
+      "txt": "",
+      "frequency": "11586.20",
+      "polarization": "H",
+      "symbol_rate": "2170",
+      "fec": "3/4",
+      "standard": "DVB-S2",
+      "modulation": "QPSK",
+      "nid": "1",
+      "tid": "1",
+      "satellite_pos": "36.0E",
+      "is_multistream": false,
+      "ms_isid": 0,
+      "pls_number": 0,
+      "pls_root": 0,
+      "pls_mode": "",
+      "ms_unreliable": false,
+      "ms_suspect": false,
+      "video_format": "mpeg4",
       "fixed_from_satellite": false,
       "t2mi": false,
       "t2mi_pid": 0,
