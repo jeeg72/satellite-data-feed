@@ -2,7 +2,7 @@
   "type": "satellite",
   "label": "3E",
   "satellite_pos": "3.0E",
-  "updated_at": "2026-12-30T08:00:02.578614",
+  "updated_at": "2026-12-30T12:00:02.239546",
   "count": 26,
   "channels": [
     {
@@ -833,8 +833,8 @@
       "fec": "3/4",
       "standard": "DVB-S2",
       "modulation": "8PSK",
-      "nid": "8192",
-      "tid": "4096",
+      "nid": "0",
+      "tid": "0",
       "satellite_pos": "3.0E",
       "is_multistream": false,
       "ms_isid": 0,
