@@ -3,8 +3,8 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2026-12-30T16:00:02.817387",
-  "count": 506,
+  "updated_at": "2026-12-30T20:00:02.039134",
+  "count": 505,
   "channels": [
     {
       "channel_name": "BBC Parliament HD",
@@ -3162,7 +3162,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Toons",
+      "channel_name": "Nick Alvinnnn!!!",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -3387,7 +3387,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Jr Too",
+      "channel_name": "Nick Jr Peppa",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -4752,7 +4752,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Jr Too Ireland",
+      "channel_name": "Nick Jr Peppa Ireland",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -4842,7 +4842,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Nick Toons Ireland",
+      "channel_name": "Nick Alvinnn!!! Ireland",
       "country": "Regno Unito",
       "category": "Children",
       "bouquet": "Sky Digital",
@@ -20694,51 +20694,6 @@
       "pmt": "263",
       "pcr": "523",
       "txt": "587",
-      "frequency": "12284.90",
-      "polarization": "V",
-      "symbol_rate": "27500",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "2",
-      "tid": "2030",
-      "satellite_pos": "28.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "Sky Action HD",
-      "country": "Regno Unito",
-      "category": "Movies",
-      "bouquet": "Sky Digital",
-      "encryption": "VideoGuard",
-      "sid": "6014",
-      "vpid": "516",
-      "audio_tracks": [
-        {
-          "pid": "644",
-          "format": "ac3",
-          "language": "eng"
-        },
-        {
-          "pid": "647",
-          "format": "",
-          "language": "nar"
-        }
-      ],
-      "pmt": "267",
-      "pcr": "516",
-      "txt": "580",
       "frequency": "12284.90",
       "polarization": "V",
       "symbol_rate": "27500",
