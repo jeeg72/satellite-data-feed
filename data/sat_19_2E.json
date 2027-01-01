@@ -2,8 +2,8 @@
   "type": "satellite",
   "label": "19_2E",
   "satellite_pos": "19.2E",
-  "updated_at": "2027-01-01T12:00:02.961657",
-  "count": 812,
+  "updated_at": "2027-01-01T16:00:02.284258",
+  "count": 811,
   "channels": [
     {
       "channel_name": "La 1 UHD",
@@ -7926,10 +7926,10 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Tagesschau 24 HD",
+      "channel_name": "DMF 3 HD",
       "country": "Germania",
-      "category": "News",
-      "bouquet": "ARD Digital",
+      "category": "Intrattenimento",
+      "bouquet": "SES",
       "encryption": "FTA",
       "sid": "10375",
       "vpid": "5401",
@@ -7937,11 +7937,6 @@
         {
           "pid": "5402",
           "format": "",
-          "language": "ger"
-        },
-        {
-          "pid": "5406",
-          "format": "ac3",
           "language": "ger"
         }
       ],
@@ -7971,10 +7966,10 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "One HD",
+      "channel_name": "DMF 1 HD",
       "country": "Germania",
-      "category": "General",
-      "bouquet": "ARD Digital",
+      "category": "Intrattenimento",
+      "bouquet": "SES",
       "encryption": "FTA",
       "sid": "10376",
       "vpid": "5411",
@@ -7982,16 +7977,6 @@
         {
           "pid": "5412",
           "format": "",
-          "language": "ger"
-        },
-        {
-          "pid": "5413",
-          "format": "",
-          "language": "mis"
-        },
-        {
-          "pid": "5416",
-          "format": "ac3",
           "language": "ger"
         }
       ],
@@ -8021,10 +8006,10 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "ARD-alpha HD",
+      "channel_name": "Telegold HD",
       "country": "Germania",
-      "category": "General",
-      "bouquet": "ARD Digital",
+      "category": "Intrattenimento",
+      "bouquet": "SES",
       "encryption": "FTA",
       "sid": "10377",
       "vpid": "5421",
@@ -8032,16 +8017,6 @@
         {
           "pid": "5422",
           "format": "",
-          "language": "ger"
-        },
-        {
-          "pid": "5423",
-          "format": "",
-          "language": "mis"
-        },
-        {
-          "pid": "5426",
-          "format": "ac3",
           "language": "ger"
         }
       ],
@@ -11801,9 +11776,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Lilo.TV",
+      "channel_name": "Dokusat 2",
       "country": "Germania",
-      "category": "Teleshopping",
+      "category": "Documentaries",
       "bouquet": "",
       "encryption": "FTA",
       "sid": "13222",
@@ -11812,7 +11787,7 @@
         {
           "pid": "2221",
           "format": "",
-          "language": ""
+          "language": "ger"
         }
       ],
       "pmt": "222",
@@ -13041,46 +13016,6 @@
       ],
       "pmt": "314",
       "pcr": "3140",
-      "txt": "",
-      "frequency": "11273.25",
-      "polarization": "H",
-      "symbol_rate": "22000",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "1",
-      "tid": "1005",
-      "satellite_pos": "19.2E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
-    {
-      "channel_name": "TV1 OOE",
-      "country": "Austria",
-      "category": "Various",
-      "bouquet": "ORS",
-      "encryption": "FTA",
-      "sid": "13315",
-      "vpid": "3150",
-      "audio_tracks": [
-        {
-          "pid": "3151",
-          "format": "",
-          "language": "ger"
-        }
-      ],
-      "pmt": "315",
-      "pcr": "3150",
       "txt": "",
       "frequency": "11273.25",
       "polarization": "H",
