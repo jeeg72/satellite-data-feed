@@ -3,7 +3,7 @@
   "label": "skydigital — 28.2E",
   "bouquet_id": "skydigital",
   "satellite_pos": "28.2E",
-  "updated_at": "2027-01-01T16:00:02.284258",
+  "updated_at": "2027-01-01T20:00:02.881719",
   "count": 506,
   "channels": [
     {
@@ -20537,9 +20537,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Hallmark+ HD",
+      "channel_name": "Sky Drama HD",
       "country": "Regno Unito",
-      "category": "Intrattenimento",
+      "category": "Movies",
       "bouquet": "Sky Digital",
       "encryption": "VideoGuard",
       "sid": "3816",
@@ -20717,7 +20717,7 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Batman HD",
+      "channel_name": "Sky Action HD",
       "country": "Regno Unito",
       "category": "Movies",
       "bouquet": "Sky Digital",
@@ -20807,9 +20807,9 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "Sky Christmas HD",
+      "channel_name": "Sky New Year HD",
       "country": "Regno Unito",
-      "category": "Movies",
+      "category": "Intrattenimento",
       "bouquet": "Sky Digital",
       "encryption": "VideoGuard",
       "sid": "6020",
