@@ -3,54 +3,9 @@
   "label": "nova — 13.0E",
   "bouquet_id": "nova",
   "satellite_pos": "13.0E",
-  "updated_at": "2027-01-01T12:00:02.961657",
-  "count": 101,
+  "updated_at": "2027-01-01T16:00:02.284258",
+  "count": 100,
   "channels": [
-    {
-      "channel_name": "Brazzers HD",
-      "country": "non definito",
-      "category": "Adult",
-      "bouquet": "Nova",
-      "encryption": "Irdeto 2",
-      "sid": "16944",
-      "vpid": "1401",
-      "audio_tracks": [
-        {
-          "pid": "1402",
-          "format": "",
-          "language": "eng"
-        },
-        {
-          "pid": "1403",
-          "format": "",
-          "language": "fra"
-        }
-      ],
-      "pmt": "1440",
-      "pcr": "1401",
-      "txt": "",
-      "frequency": "10930.00",
-      "polarization": "H",
-      "symbol_rate": "30000",
-      "fec": "2/3",
-      "standard": "DVB-S2",
-      "modulation": "8PSK",
-      "nid": "318",
-      "tid": "12100",
-      "satellite_pos": "13.0E",
-      "is_multistream": false,
-      "ms_isid": 0,
-      "pls_number": 0,
-      "pls_root": 0,
-      "pls_mode": "",
-      "ms_unreliable": false,
-      "ms_suspect": false,
-      "video_format": "mpeg4",
-      "fixed_from_satellite": false,
-      "t2mi": false,
-      "t2mi_pid": 0,
-      "t2mi_plp": 0
-    },
     {
       "channel_name": "CNN International HD",
       "country": "U.S.A.",
