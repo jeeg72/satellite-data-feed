@@ -3,7 +3,7 @@
   "label": "ncplus — 13.0E",
   "bouquet_id": "ncplus",
   "satellite_pos": "13.0E",
-  "updated_at": "2027-01-01T08:00:02.692648",
+  "updated_at": "2027-01-01T12:00:02.961657",
   "count": 272,
   "channels": [
     {
@@ -862,18 +862,23 @@
       "t2mi_plp": 0
     },
     {
-      "channel_name": "test17011",
-      "country": "",
-      "category": "",
+      "channel_name": "Eleven Extra Poland",
+      "country": "Polonia",
+      "category": "Sport",
       "bouquet": "Platforma Canal+Polsat Box",
-      "encryption": "Nagravision 3 + Conax",
+      "encryption": "Nagravision 3 + Irdeto 2 + Conax",
       "sid": "17011",
       "vpid": "211",
       "audio_tracks": [
         {
           "pid": "411",
-          "format": "",
-          "language": ""
+          "format": "ac3",
+          "language": "pol"
+        },
+        {
+          "pid": "511",
+          "format": "ac3",
+          "language": "pol"
         }
       ],
       "pmt": "1011",
